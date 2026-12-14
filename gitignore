@@ -1,0 +1,9 @@
+# Secrets: never commit these
+.env
+train_keys.sh
+
+# Files the board writes on the Kindle
+page
+train_debug.txt
+upstart_test.txt
+*.log
